@@ -1,0 +1,10 @@
+# 1-program
+
+def greet_user():
+    name = input("What is your name? ")
+    name_length = len(name)
+    print("Hello,", name + "!")
+    print("Did you know your name has", name_length, "characters?")
+
+greet_user()
+
